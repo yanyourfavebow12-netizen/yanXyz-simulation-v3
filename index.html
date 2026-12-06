@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3d23b"><title>yanXyz Simulation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="logo" href="#" aria-label="yanXyz Simulation"><span class="logo-box">YX</span><span>yanXyz <small>SIMULATION</small></span></a>
+  <div class="head-meta"><i></i> LEARNING LAB <b>01/26</b></div>
+</header>
+<main>
+<section id="welcome" class="page active">
+  <div class="welcome-layout">
+    <div class="welcome-copy">
+      <div class="kicker"><span>WELCOME TO</span><span class="kicker-line"></span><span>YANXYZ / 001</span></div>
+      <h1>READY<br>TO <em>TEST?</em></h1>
+      <p class="intro">Tempat latihan sebelum menghadapi ujian. Asah pemahamanmu, kerjakan soal, dan lihat hasilnya secara langsung.</p>
+      <button class="btn btn-yellow" id="enterBtn">MASUK KE WEBSITE <b>↗</b></button>
+      <div class="hand-note">PICK YOUR LEVEL. DO YOUR BEST.</div><div class="developer-credit">DEVELOPER <b>yanXyz</b></div>
+    </div>
+    <div class="comic-cover">
+      <div class="cover-burst">GO!</div>
+      <div class="cover-word">THINK<br>FASTER!</div>
+      <div class="cover-bottom">YANXYZ<br>SIMULATION</div>
+      <span class="cover-no">NO. 001</span>
+    </div>
+  </div>
+  <div class="welcome-strip"><span>11 MATA PELAJARAN</span><b>✳</b><span>30 SOAL / SESI</span><b>✳</b><span>4 TINGKAT KESULITAN</span><b>✳</b><span>SKOR OTOMATIS</span></div>
+  <div class="about-grid">
+    <article class="comic-card about-card"><span class="card-index">01 / ABOUT</span><h2>LATIHAN<br>JADI TERARAH.</h2><p>Pilih kelas, pelajaran, dan level yang ingin kamu coba. Selesaikan satu sesi dan cek hasilnya.</p></article>
+    <article class="comic-card about-card yellow-card"><span class="card-index">02 / YOUR GOAL</span><h2>SMALL STEPS.<br>BIG PROGRESS.</h2><p>Gunakan hasil latihan untuk mengetahui materi yang perlu dipelajari lagi.</p></article>
+  </div>
+  <footer><span>© 2026 yanXyz Simulation</span><span>DEVELOPER : yanXyz</span></footer>
+</section>
+
+<section id="setup" class="page">
+  <div class="page-heading"><div><span class="eyebrow">PAGE 02 / EXAM SETUP</span><h1>ATUR <em>UJIANMU.</em></h1><p>Isi data peserta, lalu tentukan tantangan yang mau kamu hadapi.</p></div><div class="heading-stamp">LET'S<br>START!</div></div>
+  <div class="setup-columns">
+    <div class="comic-card form-card">
+      <div class="card-bar"><span>01 — DATA PESERTA</span><b>▣</b></div>
+      <label for="studentName">Nama peserta</label><input id="studentName" type="text" maxlength="32" placeholder="Masukkan nama">
+      <label for="grade">Kelas</label>
+      <select id="grade"><optgroup label="SMP"><option value="7">Kelas 7</option><option value="8">Kelas 8</option><option value="9">Kelas 9</option></optgroup><optgroup label="SMA"><option value="10">Kelas 10</option><option value="11">Kelas 11</option><option value="12">Kelas 12</option></optgroup></select>
+    </div>
+    <div class="comic-card form-card">
+      <div class="card-bar"><span>02 — PENGATURAN UJIAN</span><b>▣</b></div>
+      <label for="subject">Mata pelajaran</label><select id="subject"></select>
+      <label>Tingkat kesulitan</label>
+      <div class="difficulty-grid">
+        <button class="difficulty selected" data-level="easy"><b>01</b><strong>EASY</strong><small>Dasar</small></button>
+        <button class="difficulty" data-level="medium"><b>02</b><strong>MEDIUM</strong><small>Menengah</small></button>
+        <button class="difficulty" data-level="difficult"><b>03</b><strong>DIFFICULT</strong><small>Lanjutan</small></button>
+        <button class="difficulty" data-level="very"><b>04</b><strong>VERY HARD</strong><small>Penalaran</small></button>
+      </div>
+      <p class="form-hint" id="levelHint">Level Easy — soal pengenalan dan konsep dasar.</p>
+    </div>
+  </div>
+  <div class="setup-actions"><button class="btn btn-light" id="backWelcome">← KEMBALI</button><button class="btn btn-yellow" id="startExam">MULAI UJIAN <b>↗</b></button></div>
+  <footer><span>© 2026 yanXyz Simulation</span><span>DEVELOPER : yanXyz</span></footer>
+</section>
+
+<section id="exam" class="page">
+  <div class="exam-top">
+    <div><span class="eyebrow">YANXYZ / EXAM IN PROGRESS</span><h2 id="examTitle">Matematika — Kelas 7</h2><p id="candidate"></p></div>
+    <div class="timer"><small>SISA WAKTU</small><strong id="timer">30:00</strong></div>
+  </div>
+  <div class="exam-grid">
+    <aside class="comic-card navigator"><div class="card-bar"><span>NOMOR SOAL</span><b id="progress">0/30</b></div><div class="number-grid" id="numberGrid"></div><div class="nav-legend"><span><i class="current-key"></i> Aktif</span><span><i class="answered-key"></i> Dijawab</span></div><button class="btn btn-dark full" id="submitExam">KUMPULKAN</button></aside>
+    <div class="question-column">
+      <div class="question-label"><b id="questionCount">QUESTION 01 / 30</b><span id="levelBadge">EASY</span></div>
+      <article class="comic-card question-card"><div class="question-mark">?</div><p id="questionText">Soal akan tampil di sini.</p><div id="optionList" class="option-list"></div></article>
+      <div class="question-actions"><button class="btn btn-light" id="prevQuestion">← SEBELUMNYA</button><button class="btn btn-yellow" id="nextQuestion">SELANJUTNYA →</button></div>
+    </div>
+  </div>
+  <footer><span>© 2026 yanXyz Simulation</span><span>FOCUS ON YOUR ANSWERS.</span></footer>
+</section>
+
+<section id="result" class="page">
+  <div class="result-wrap">
+    <div class="eyebrow centered">EXAM REPORT / SESSION FINISHED</div>
+    <article class="comic-card result-card">
+      <div class="result-burst">DONE!</div><span class="eyebrow">HASIL SIMULASI</span><h1 id="resultHeadline">LATIHAN SELESAI!</h1>
+      <p class="result-name" id="resultName"></p>
+      <div class="score"><strong id="score">0</strong><span>/100</span></div>
+      <div class="result-stats"><div><small>BENAR</small><b id="correct">0</b></div><div><small>SALAH</small><b id="wrong">0</b></div><div><small>DIJAWAB</small><b id="answered">0/30</b></div></div>
+      <p id="resultMessage" class="result-message"></p>
+      <div class="result-buttons"><button class="btn btn-yellow" id="showReview">LIHAT PEMBAHASAN</button><button class="btn btn-light" id="returnHome">KEMBALI KE AWAL</button></div>
+    </article>
+    <div id="review" class="review hidden"></div>
+  </div>
+  <footer><span>© 2026 yanXyz Simulation</span><span>KEEP LEARNING.</span></footer>
+</section>
+</main>
+<script src="app.js"></script>
+</body></html>
